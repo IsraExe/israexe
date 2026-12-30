@@ -1,6 +1,3 @@
-<div align="center">
-  Olá! Eu sou o Israel 👋
-</div>
 <br>
 <div align="center">
   <a href="https://github.com/israexe">
